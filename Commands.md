@@ -1,6 +1,6 @@
 last modified: 06/22/2016 about 15:00
 ***
-Key: <one perimeter, one argument>, [one perimeter, multiple arguments], (type)
+Key: < one perimeter, one argument >, [one perimeter, multiple arguments], (type)
 
 (int) must be an integer (e.g. 1, 6, 10, -5),
 (string) can be anything (int, float, string) but a dict, list, tuple, etc. (e.g. hello, 64, 9.008),
