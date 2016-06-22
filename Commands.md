@@ -32,7 +32,7 @@ Takes no arguments.
 ### `!tts <state (string)>`
 **!!This command does not currently work!!**
 
-*!!Not callable as of [#21](https://github.com/TheNOOFClan/S.C.S.I./pull/21)!!*
+*!!Not callable as of Version 0.0.0!!*
 
 Sets the bot to use/not use TTS.
 Can only be used by members with designated "BOTMIN" role.
