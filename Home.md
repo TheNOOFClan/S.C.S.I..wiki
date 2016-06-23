@@ -10,4 +10,4 @@
               c
               e
 ***
-S.C.S.I. is an auto mod bot written by some friends licensed under MIT license for discord servers. Anyone & everyone is welcome to fork and contribute.
+S.C.S.I. is an auto mod bot written by some friends licensed under MIT license for discord servers. Anyone & everyone is welcome to fork and contribute. S.C.S.I. uses the [Discord.py](https://github.com/Rapptz/discord.py) API wrapper.
