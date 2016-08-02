@@ -7,5 +7,5 @@ Versioning and branch hierarchy:
 
 ***
 # Past versioning system:
-* < merges to master >.<merges to major >.< merges to minor >, used until 7/10/2016
+* < merges to master >.< merges to major >.< merges to minor >, used until 7/10/2016
 * Non-significant system, used until 6/22/2016
