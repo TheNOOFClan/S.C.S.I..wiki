@@ -1,5 +1,5 @@
 ## `findChannel(name)`
-Returns the channel object with the name from argument name. If no channel found, returns -1
+Returns the channel object with the name `name`. If no channel found, returns `-1`
 
 ## `checkRole(user, roleRec)`
 Returns `True` if the `user` has the role `roleRec`. Returns `False` otherwise.
